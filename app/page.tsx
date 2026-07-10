@@ -1,3 +1,4 @@
+import EstimateForm from "./EstimateForm";
 const services = [
   "Free estimates",
   "In-home PC and Mac troubleshooting",
@@ -169,121 +170,7 @@ export default function Home() {
             </div>
           </div>
 
-          <form action="https://formspree.io/f/xrewnbvy" method="POST" className="space-y-5 rounded-xl bg-white p-6 text-slate-900">
-            <input
-              type="text"
-              name="_gotcha"
-              className="hidden"
-              tabIndex={-1}
-              autoComplete="off"
-            />
-            <div>
-              <label htmlFor="name" className="mb-2 block font-bold">
-                Name
-              </label>
-              <input
-                id="name"
-                name="name"
-                type="text"
-                required
-                placeholder="Your name"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
-              />
-            </div>
-
-            <div>
-              <label htmlFor="email" className="mb-2 block font-bold">
-                Email
-              </label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                required
-                placeholder="you@example.com"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
-              />
-            </div>
-
-            <div>
-              <label htmlFor="phone" className="mb-2 block font-bold">
-                Phone
-              </label>
-              <input
-                id="phone"
-                name="phone"
-                type="tel"
-                placeholder="Your phone number"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
-              />
-            </div>
-
-            <div>
-              <label htmlFor="location" className="mb-2 block font-bold">
-                City or ZIP code
-              </label>
-              <input
-                id="location"
-                name="location"
-                type="text"
-                required
-                placeholder="Mercersburg, PA or 17236"
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
-              />
-            </div>
-
-            <div>
-              <label htmlFor="service" className="mb-2 block font-bold">
-                Service needed
-              </label>
-              <select
-                id="service"
-                name="service"
-                required
-                defaultValue=""
-                className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-[#006BB6]"
-              >
-                <option value="" disabled>
-                  Select a service
-                </option>
-                <option value="Wi-Fi and network help">
-                  Wi-Fi and network help
-                </option>
-                <option value="Device setup">Device setup</option>
-                <option value="Technology tutoring">
-                  Technology tutoring
-                </option>
-                <option value="Other technology help">
-                  Other technology help
-                </option>
-              </select>
-            </div>
-
-            <div>
-              <label htmlFor="message" className="mb-2 block font-bold">
-                How can we help?
-              </label>
-              <textarea
-                id="message"
-                name="message"
-                required
-                rows={5}
-                placeholder="Describe the technology problem..."
-                className="w-full resize-none rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
-              />
-            </div>
-
-            <button
-              type="submit"
-              className="w-full rounded-lg bg-[#F58426] px-7 py-3 font-bold text-white transition hover:bg-orange-600"
-            >
-              Request Free Estimate
-            </button>
-
-            <p className="text-center text-sm text-slate-500">
-              Your information will only be used to respond to your request.
-            </p>
-          </form>
+          <EstimateForm />
         </div>
       </section>
 
