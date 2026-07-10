@@ -169,7 +169,7 @@ export default function Home() {
             </div>
           </div>
 
-          <form className="space-y-5 rounded-xl bg-white p-6 text-slate-900">
+          <form action="https://formspree.io/f/xrewnbvy" method="POST" className="space-y-5 rounded-xl bg-white p-6 text-slate-900">
             <div>
               <label htmlFor="name" className="mb-2 block font-bold">
                 Name
