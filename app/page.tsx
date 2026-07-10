@@ -1,7 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 const services = [
   "Free estimates",
   "In-home PC and Mac troubleshooting",
@@ -30,11 +26,9 @@ export default function Home() {
             <a href="#services" className="transition hover:text-[#F58426]">
               Services
             </a>
-
             <a href="#about" className="transition hover:text-[#F58426]">
               About
             </a>
-
             <a href="#contact" className="transition hover:text-[#F58426]">
               Contact
             </a>
@@ -42,12 +36,7 @@ export default function Home() {
         </div>
       </nav>
 
-      <motion.section
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        className="bg-[#006BB6] px-6 py-20 text-white sm:py-28"
-      >
+      <section className="bg-[#006BB6] px-6 py-20 text-white sm:py-28">
         <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2">
           <div>
             <p className="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-[#F58426]">
@@ -89,7 +78,7 @@ export default function Home() {
             />
           </div>
         </div>
-      </motion.section>
+      </section>
 
       <section id="services" className="scroll-mt-24 px-6 py-20">
         <div className="mx-auto max-w-6xl">
@@ -107,19 +96,14 @@ export default function Home() {
           </p>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service, index) => (
-              <motion.article
+            {services.map((service) => (
+              <article
                 key={service}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.05 }}
                 className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
               >
                 <div className="mb-4 h-2 w-12 rounded-full bg-[#F58426]" />
-
                 <h3 className="text-lg font-bold text-[#006BB6]">{service}</h3>
-              </motion.article>
+              </article>
             ))}
           </div>
         </div>
@@ -190,7 +174,6 @@ export default function Home() {
               <label htmlFor="name" className="mb-2 block font-bold">
                 Name
               </label>
-
               <input
                 id="name"
                 name="name"
@@ -205,7 +188,6 @@ export default function Home() {
               <label htmlFor="email" className="mb-2 block font-bold">
                 Email
               </label>
-
               <input
                 id="email"
                 name="email"
@@ -220,7 +202,6 @@ export default function Home() {
               <label htmlFor="phone" className="mb-2 block font-bold">
                 Phone
               </label>
-
               <input
                 id="phone"
                 name="phone"
@@ -234,7 +215,6 @@ export default function Home() {
               <label htmlFor="message" className="mb-2 block font-bold">
                 How can we help?
               </label>
-
               <textarea
                 id="message"
                 name="message"
