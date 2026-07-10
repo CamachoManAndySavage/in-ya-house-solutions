@@ -219,6 +219,20 @@ export default function Home() {
             </div>
 
             <div>
+              <label htmlFor="location" className="mb-2 block font-bold">
+                City or ZIP code
+              </label>
+              <input
+                id="location"
+                name="location"
+                type="text"
+                required
+                placeholder="Mercersburg, PA or 17236"
+                className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none focus:border-[#006BB6]"
+              />
+            </div>
+
+            <div>
               <label htmlFor="service" className="mb-2 block font-bold">
                 Service needed
               </label>
