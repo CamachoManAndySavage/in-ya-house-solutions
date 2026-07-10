@@ -279,6 +279,10 @@ export default function Home() {
             >
               Request Free Estimate
             </button>
+
+            <p className="text-center text-sm text-slate-500">
+              Your information will only be used to respond to your request.
+            </p>
           </form>
         </div>
       </section>
