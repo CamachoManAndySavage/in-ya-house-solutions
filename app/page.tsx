@@ -131,19 +131,39 @@ export default function Home() {
       <section id="about" className="scroll-mt-24 bg-slate-100 px-6 py-20">
         <div className="mx-auto max-w-6xl">
           <p className="font-bold uppercase tracking-widest text-[#F58426]">
-            About Us
+            About Me
           </p>
 
           <h2 className="mt-2 text-3xl font-black text-[#006BB6] sm:text-4xl">
-            Technology support without the frustration
+            Technology help from someone who actually listens
           </h2>
 
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700">
-            In-Ya-House Solutions helps homeowners understand, install, secure,
-            and troubleshoot the technology they use every day. Our goal is to
-            provide honest explanations, practical solutions, and dependable
-            service inside your home.
-          </p>
+          <div className="mt-6 max-w-4xl space-y-5 text-lg leading-8 text-slate-700">
+            <p>
+              In-Ya-House Solutions was founded by Andrew Camacho to provide
+              straightforward, reliable technology help without confusing
+              instructions, unnecessary upgrades, or expensive service calls.
+            </p>
+
+            <p>
+              Andrew has earned the Google IT Support Professional Certificate
+              and continues to build his skills in networking, computer systems,
+              and cybersecurity. He takes a patient, hands-on approach and
+              explains technology in plain language.
+            </p>
+
+            <p>
+              Whether you need help improving your Wi-Fi, setting up a new
+              device, troubleshooting a home network, or learning how to use
+              your technology, In-Ya-House Solutions is here to help.
+            </p>
+
+            <p>
+              Based in Mercersburg, Pennsylvania, Andrew serves local homes and
+              small businesses with personalized support, honest
+              recommendations, and free estimates.
+            </p>
+          </div>
         </div>
       </section>
 
