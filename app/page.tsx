@@ -219,6 +219,33 @@ export default function Home() {
             </div>
 
             <div>
+              <label htmlFor="service" className="mb-2 block font-bold">
+                Service needed
+              </label>
+              <select
+                id="service"
+                name="service"
+                required
+                defaultValue=""
+                className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-[#006BB6]"
+              >
+                <option value="" disabled>
+                  Select a service
+                </option>
+                <option value="Wi-Fi and network help">
+                  Wi-Fi and network help
+                </option>
+                <option value="Device setup">Device setup</option>
+                <option value="Technology tutoring">
+                  Technology tutoring
+                </option>
+                <option value="Other technology help">
+                  Other technology help
+                </option>
+              </select>
+            </div>
+
+            <div>
               <label htmlFor="message" className="mb-2 block font-bold">
                 How can we help?
               </label>
