@@ -1,20 +1,70 @@
 "use client";
 
 import { motion } from "framer-motion";
+import {
+  Bug,
+  GraduationCap,
+  HardDrive,
+  House,
+  Laptop,
+  Monitor,
+  Printer,
+  Router,
+  ShieldCheck,
+  Smartphone,
+  Tv,
+  Wifi,
+} from "lucide-react";
 
 const services = [
-  "Free estimates",
-  "In-home PC and Mac troubleshooting",
-  "Wi-Fi setup and whole-home coverage optimization",
-  "Router and modem installation",
-  "Network security and guest Wi-Fi setup",
-  "Smart TVs, cameras, doorbells, and streaming devices",
-  "New computer, phone, and tablet setup",
-  "Virus removal and performance optimization",
-  "Data backup setup",
-  "Printer and scanner setup",
-  "Home office setup",
-  "Basic technology and cybersecurity training",
+  {
+    title: "Free estimates",
+    Icon: Home,
+  },
+  {
+    title: "In-home PC and Mac troubleshooting",
+    Icon: Laptop,
+  },
+  {
+    title: "Wi-Fi setup and whole-home coverage optimization",
+    Icon: Wifi,
+  },
+  {
+    title: "Router and modem installation",
+    Icon: Router,
+  },
+  {
+    title: "Network security and guest Wi-Fi setup",
+    Icon: ShieldCheck,
+  },
+  {
+    title: "Smart TVs, cameras, doorbells, and streaming devices",
+    Icon: Tv,
+  },
+  {
+    title: "New computer, phone, and tablet setup",
+    Icon: Smartphone,
+  },
+  {
+    title: "Virus removal and performance optimization",
+    Icon: Bug,
+  },
+  {
+    title: "Data backup setup",
+    Icon: HardDrive,
+  },
+  {
+    title: "Printer and scanner setup",
+    Icon: Printer,
+  },
+  {
+    title: "Home office setup",
+    Icon: Monitor,
+  },
+  {
+    title: "Basic technology and cybersecurity training",
+    Icon: GraduationCap,
+  },
 ];
 
 export default function Home() {
@@ -107,20 +157,30 @@ export default function Home() {
           </p>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service, index) => (
-              <motion.article
-                key={service}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.05 }}
-                className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
-              >
-                <div className="mb-4 h-2 w-12 rounded-full bg-[#F58426]" />
+            {services.map((service, index) => {
+              const Icon = service.Icon;
 
-                <h3 className="text-lg font-bold text-[#006BB6]">{service}</h3>
-              </motion.article>
-            ))}
+              return (
+                <motion.article
+                  key={service.title}
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.05 }}
+                  className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#006BB6] text-white">
+                    <Icon size={26} strokeWidth={2.5} />
+                  </div>
+
+                  <div className="mb-4 h-2 w-12 rounded-full bg-[#F58426]" />
+
+                  <h3 className="text-lg font-bold text-[#006BB6]">
+                    {service.title}
+                  </h3>
+                </motion.article>
+              );
+            })}
           </div>
         </div>
       </section>
